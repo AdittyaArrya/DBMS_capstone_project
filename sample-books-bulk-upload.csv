@@ -1,6 +1,0 @@
-title,author,isbn,category,publisher,publishedYear,totalCopies,shelfLocation,description
-Fundamentals of Database Systems,Ramez Elmasri & Shamkant Navathe,978-0133970777,Database Systems,Pearson,2020,5,CS-102,Core textbook on ER modeling relational algebra and normalization.
-Node.js Design Patterns,Mario Casciaro & Luciano Mammino,978-1839214110,Web Development,Packt Publishing,2020,4,WD-210,Design and implement production-grade Node.js applications.
-Learning React,Alex Banks & Eve Porcello,978-1492051725,Web Development,O'Reilly Media,2020,6,WD-211,Modern patterns for developing React apps with Hooks and Context.
-Computer Organization and Design,David A. Patterson & John L. Hennessy,978-0128201091,Computer Architecture,Morgan Kaufmann,2021,4,CA-305,The hardware/software interface for modern processors.
-Hands-On Machine Learning,Aurelien Geron,978-1098125974,Artificial Intelligence,O'Reilly Media,2022,5,AI-508,Concepts tools and techniques to build intelligent systems with Python.
